@@ -104,7 +104,7 @@ if orders_file and transactions_file:
     revenue_summary, deferred_summary, deferred_df = summarize(orders_file, transactions_file)
     combined_deferred = generate_merged_deferred_report(deferred_summary, deferred_df)
 
-    tab1, tab2 = st.tabs(["📈 Recognized Revenue", "📦 Deferred Revenue (Merged)"])
+    tab1, tab2 = st.tabs(["📈 Recognized Revenue", "📦 Deferred Revenue"])
 
     with tab1:
         st.subheader("Recognized Revenue and Cashflow")
